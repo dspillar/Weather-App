@@ -9,6 +9,9 @@ Switch between Fahrenheit and Celsius
 Tkinter, Requests, Python, and OpenWeatherMap API
 
 install requirements with pip install -r requirements.txt
+
 Get an API key from OpenWeatherMap
+
 Download the config file and put the key in the ""
+
 Run the WeatherApp in the same folder
